@@ -1,5 +1,5 @@
 {
-  "name": "youtube-vision",
+  "name": "@iflow-mcp/youtube-vision",
   "version": "0.1.1",
   "description": "MCP server using Gemini Vision API to interact with YouTube videos.",
   "main": "dist/index.js",
